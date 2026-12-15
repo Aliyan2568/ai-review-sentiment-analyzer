@@ -5,7 +5,6 @@ analyzer = pipeline(
     model="./sentiment_model",
     tokenizer="./sentiment_model"
 )
-
 positive_count = 0
 negative_count = 0
 
@@ -30,7 +29,7 @@ while True:
         negative_count += 1
 
     print(f"\nSentiment: {sentiment}")
-    print(f"Confidence: {confidence:.2f}%")
+    print(f"Confidence level: {confidence:.2f}%")
 
     print("\nReview Statistics")
     print(f"Positive Reviews: {positive_count}")
